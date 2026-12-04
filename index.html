@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#100d18" />
+  <meta name="description" content="Portfolio de Julieta Abraham — Diseño gráfico, multimedia, comunicación visual y edición audiovisual." />
+  <meta property="og:title" content="Julieta Abraham — Diseño gráfico & multimedia" />
+  <meta property="og:description" content="Diseño con otra mirada. Comunicación visual, imágenes en movimiento e ideas que se entienden." />
+  <meta property="og:image" content="assets/images/showreel-poster.png" />
+  <title>Julieta Abraham — Diseño gráfico & multimedia</title>
+  <link rel="icon" type="image/webp" href="assets/images/ja-mark.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Mono:wght@400;700&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="scanlines" aria-hidden="true"></div>
+  <div class="aurora aurora--one" aria-hidden="true"></div>
+  <div class="aurora aurora--two" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+
+  <div class="boot-screen" aria-hidden="true">
+    <div class="boot-window">
+      <div class="window-bar"><span>JULI.EXE</span><span>— □ ×</span></div>
+      <div class="boot-content">
+        <div class="boot-mark">ja<span>✦</span></div>
+        <p data-i18n="bootMessage">INICIANDO SISTEMA CREATIVO<span class="blink">_</span></p>
+        <div class="boot-track"><i></i></div>
+        <small data-i18n="bootLocation">BUENOS AIRES · PORTFOLIO</small>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio" data-i18n-aria="goHome">
+      <img src="assets/images/ja-mark.png" alt="Monograma JA" data-i18n-alt="monogramAlt" />
+      <span><b>JULIETA ABRAHAM</b><small data-i18n="brandDiscipline">DISEÑO · MULTIMEDIA</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Abrir menú" data-i18n-aria="menuOpen" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Navegación principal" data-i18n-aria="mainNavigation">
+      <a href="#proyectos" data-i18n="navWork">Proyectos</a>
+      <a href="#sobre-mi" data-i18n="navAbout">Sobre mí</a>
+      <a href="#experiencia" data-i18n="navExperience">Experiencia</a>
+      <a href="#contacto" data-i18n="navContact">Contacto</a>
+    </nav>
+    <div class="header-actions">
+      <button class="lang-toggle" type="button" aria-label="Switch language" data-i18n-aria="switchLanguage"><span class="lang-current">ES</span><span class="lang-divider">/</span><span>EN</span></button>
+      <a class="header-cta" href="docs/CV_Julieta_Abraham.pdf" data-cv-link target="_blank" rel="noopener noreferrer"><span data-i18n="cvShort">CV</span><span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-shell" id="inicio">
+      <div class="hero-copy reveal">
+        <div class="eyebrow"><span class="status-dot"></span><span data-i18n="heroStatus">SISTEMA ACTIVO · DISPONIBLE PARA NUEVOS PROYECTOS</span></div>
+        <p class="hero-kicker">BUENOS AIRES, ARGENTINA</p>
+        <h1><span data-i18n="heroLineOne">Diseño con</span><br /><em data-i18n="heroLineTwo">otra mirada.</em></h1>
+        <p class="hero-description" data-i18n="heroDescription">Comunicación visual, imágenes en movimiento e ideas que se entienden.</p>
+        <div class="hero-tags"><span data-i18n="heroTagDesign">DISEÑO GRÁFICO</span><i>✳</i><span data-i18n="heroTagMultimedia">MULTIMEDIA</span><i>✳</i><span data-i18n="heroTagMotion">ANIMACIÓN Y VIDEO</span></div>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#proyectos"><span data-i18n="explore">Explorar proyectos</span><b>↘</b></a>
+          <a class="button button-ghost" href="docs/CV_Julieta_Abraham.pdf" data-cv-link target="_blank" rel="noopener noreferrer"><span data-i18n="downloadCV">Descargar CV</span><b>↓</b></a>
+        </div>
+        <div class="hero-footnote"><span class="mono">[01]</span><span data-i18n="heroFootnote">Diseño, narrativa y experimentación visual.</span></div>
+      </div>
+
+      <div class="hero-visual reveal reveal-delay">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="floating-label label-top"><span class="tiny-square"></span> <span data-i18n="visualSystem">SISTEMA VISUAL / 001</span></div>
+        <div class="desktop-window">
+          <div class="window-titlebar"><div class="window-title"><span class="window-icon">✳</span> <span data-i18n="windowProjectPath">C:\proyectos\julieta.exe</span></div><div class="window-controls"><i>−</i><i>□</i><i>×</i></div></div>
+          <div class="window-toolbar"><span data-i18n="windowFile">ARCHIVO</span><span data-i18n="editingTag">EDICIÓN</span><span data-i18n="windowView">VER</span><span data-i18n="windowHelp">AYUDA</span><span class="window-time">00:26:00</span></div>
+          <button class="showreel-preview" type="button" data-showreel aria-label="Reproducir reel de presentación" data-i18n-aria="playShowreelAria">
+            <img src="assets/images/showreel-poster.png" alt="Fotograma del reel de presentación de Julieta" data-i18n-alt="showreelImageAlt" />
+            <span class="preview-vignette"></span>
+            <span class="play-button"><b>▶</b><small data-i18n="playDemoReel">REPRODUCIR REEL</small></span>
+            <span class="preview-caption" data-i18n="previewCaption">UNIVERSOS / 3 ARCHIVOS / SESIÓN ACTIVA_</span>
+          </button>
+          <div class="window-status"><span><i class="status-led"></i> <span data-i18n="ready">LISTO</span></span><span>1920 × 1080 · 25 FPS</span><span>100%</span></div>
+        </div>
+        <div class="floating-card floating-card--left"><span class="mono" data-i18n="nowPlaying">EN REPRODUCCIÓN</span><strong data-i18n="visualExperiments">exploración<br /><em>visual</em></strong><span class="equalizer"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+        <div class="floating-card floating-card--right"><span class="mono" data-i18n="session01">SESIÓN 01</span><strong data-i18n="visualPortfolio">diseño<br />multimedia</strong><span class="mini-coordinates">34°36' S / 58°22' W</span></div>
+        <div class="floating-label label-bottom">✦ <span data-i18n="heroVisualCaption">UN ESPACIO PARA IDEAS EN MOVIMIENTO</span></div>
+      </div>
+      <a class="scroll-cue" href="#proyectos"><span class="scroll-line"></span><span data-i18n="scroll">BAJÁ PARA EXPLORAR</span></a>
+    </section>
+
+    <section class="ticker" aria-label="Áreas de trabajo" data-i18n-aria="workAreas"><div class="ticker-track"><span data-i18n="tickerGraphic">DISEÑO GRÁFICO</span><i>✳</i><span data-i18n="tickerVideo">EDICIÓN AUDIOVISUAL</span><i>✳</i><span data-i18n="tickerCommunication">COMUNICACIÓN VISUAL</span><i>✳</i><span data-i18n="marqueeMotion">ANIMACIÓN Y MULTIMEDIA</span><i>✳</i><span data-i18n="tickerGraphic">DISEÑO GRÁFICO</span><i>✳</i><span data-i18n="tickerVideo">EDICIÓN AUDIOVISUAL</span><i>✳</i><span data-i18n="tickerCommunication">COMUNICACIÓN VISUAL</span><i>✳</i><span data-i18n="marqueeMotion">ANIMACIÓN Y MULTIMEDIA</span><i>✳</i></div></section>
+
+    <section class="projects-section section-shell" id="proyectos">
+      <div class="section-heading reveal">
+        <div><p class="section-index" data-i18n="projectsIndex">01 / PROYECTOS SELECCIONADOS</p><h2 data-i18n="projectsTitle">Universo <em>creativo.</em></h2></div>
+        <p class="section-intro" data-i18n="projectsIntro">Una selección de proyectos académicos y profesionales donde conviven la exploración visual, el diseño y la comunicación.</p>
+      </div>
+      <div class="project-filters reveal" role="group" aria-label="Filtrar proyectos" data-i18n-aria="filterProjects">
+        <button class="filter-chip active" data-filter="all" data-i18n="filterAll">Todos</button>
+        <button class="filter-chip" data-filter="audiovisual" data-i18n="filterAudio">Audiovisual</button>
+        <button class="filter-chip" data-filter="graphic" data-i18n="filterGraphic">Diseño gráfico</button>
+<button class="filter-chip" data-filter="branding" data-i18n="filterBranding">Identidad de marca</button>
+      </div>
+
+      <div class="projects-grid">
+        <button class="project-card project-card--feature project-card--dreams reveal" data-project="dreams" data-category="audiovisual">
+          <span class="project-number">01 <i>—</i> <span data-i18n="academicProject">PROYECTO ACADÉMICO</span></span>
+          <div class="project-image project-image--dream"><img src="assets/images/archivo-de-suenos-poster.png" alt="Fotograma de Archivo de Sueños, proyecto audiovisual de Julieta Abraham" data-i18n-alt="dreamsImageAlt" loading="lazy" /><span class="image-glow"></span><span class="image-open" data-i18n="viewProject">VER PROYECTO ↗</span></div>
+          <div class="project-meta"><div><p class="project-category" data-i18n="audiovisualCategory">AUDIOVISUAL / ESCUELA DA VINCI</p><h3 data-i18n="dreamsTitle">Universo <em>audiovisual</em></h3></div><span class="project-arrow">↗</span></div>
+          <p class="project-desc" data-i18n="dreamsCard">Archivo de Sueños, reel de presentación y carrete: tres piezas atravesadas por estéticas dreamcore, liminal spaces y weirdcore.</p>
+          <div class="project-tags"><span data-i18n="videoTag">VIDEO</span><span data-i18n="editingTag">EDICIÓN</span><span data-i18n="visualNarrativeTag">NARRATIVA VISUAL</span></div>
+        </button>
+
+        <button class="project-card project-card--umbral reveal reveal-delay" data-project="umbral" data-category="audiovisual">
+          <span class="project-number">02 <i>—</i> <span data-i18n="academicProject">PROYECTO ACADÉMICO</span></span>
+          <div class="project-image project-image--umbral"><img src="assets/images/umbral-final-frame.png" alt="Pieza audiovisual para tótem de Umbral Escape Room" data-i18n-alt="umbralImageAlt" loading="lazy" /><span class="image-glow"></span><span class="image-open" data-i18n="viewProject">VER PROYECTO ↗</span><div class="umbral-stamp">UMBRAL<br /><small data-i18n="escapeRoom">SALA DE ESCAPE</small></div></div>
+          <div class="project-meta"><div><p class="project-category" data-i18n="umbralCategory">AUDIOVISUAL / PUBLICIDAD PARA SALA DE ESCAPE</p><h3 data-i18n="umbralTitle">Tótem <em>Umbral</em></h3></div><span class="project-arrow">↗</span></div>
+          <p class="project-desc" data-i18n="umbralCard">Pieza audiovisual para tótem digital de una sala de escape conceptual, con foco en atmósfera y mensaje publicitario.</p>
+          <div class="project-tags"><span data-i18n="totemTag">TÓTEM</span><span data-i18n="videoTag">VIDEO</span><span data-i18n="campaignTag">CAMPAÑA</span></div>
+        </button>
+
+        <button class="project-card project-card--pulso reveal" data-project="pulso" data-category="graphic">
+          <span class="project-number">03 <i>—</i> <span data-i18n="professionalExperience">EXPERIENCIA PROFESIONAL</span></span>
+          <div class="project-image project-image--pulso"><img src="assets/images/pulso-cover.png" alt="Pieza gráfica de la campaña interna Pulso Securion" data-i18n-alt="pulsoImageAlt" loading="lazy" /><span class="image-glow"></span><span class="image-open" data-i18n="viewProject">VER PROYECTO ↗</span></div>
+          <div class="project-meta"><div><p class="project-category" data-i18n="securionCategory">COMUNICACIÓN VISUAL / SECURION</p><h3>Pulso <em>Securion</em></h3></div><span class="project-arrow">↗</span></div>
+          <p class="project-desc" data-i18n="pulsoCard">Sistema gráfico y piezas de comunicación interna para una campaña institucional con identidad visual consistente.</p>
+          <div class="project-tags"><span data-i18n="campaignTag">CAMPAÑA</span><span data-i18n="graphicPieces">PIEZAS GRÁFICAS</span><span data-i18n="videoTag">VIDEO</span></div>
+        </button>
+
+        <button class="project-card project-card--feature project-card--agrofy reveal reveal-delay" data-project="agrofy" data-category="graphic">
+          <span class="project-number">04 <i>—</i> <span data-i18n="designProject">PROYECTO DE DISEÑO</span></span>
+          <div class="project-image project-image--agrofy"><img src="assets/images/agrofy-pay-horizontal.jpg" alt="Pieza publicitaria horizontal de Agrofy Pay con promoción de hasta 15 por ciento de descuento" data-i18n-alt="agrofyImageAlt" loading="lazy" /><span class="image-glow"></span><span class="image-open" data-i18n="viewProject">VER PROYECTO ↗</span></div>
+          <div class="project-meta"><div><p class="project-category" data-i18n="agrofyCategory">DISEÑO GRÁFICO / PUBLICIDAD DIGITAL</p><h3>Agrofy <em>Pay</em></h3></div><span class="project-arrow">↗</span></div>
+          <p class="project-desc" data-i18n="agrofyCard">Piezas publicitarias y adaptaciones de una campaña promocional para distintos formatos digitales, con edición fotográfica y anuncios web.</p>
+          <div class="project-tags"><span data-i18n="campaignTag">CAMPAÑA</span><span data-i18n="adaptationsTag">ADAPTACIONES</span><span data-i18n="bannersTag">ANUNCIOS WEB</span></div>
+        </button>
+
+
+        <button class="project-card project-card--psych reveal" data-project="psych" data-category="graphic">
+          <span class="project-number">05 <i>—</i> <span data-i18n="academicProject">PROYECTO ACADÉMICO</span></span>
+          <div class="project-image project-image--psych"><img src="assets/images/psico-cover.png" alt="Composición con afiche de Crocs y campaña de concientización sobre tabaquismo" data-i18n-alt="psychImageAlt" loading="lazy" /><span class="image-glow"></span><span class="image-open" data-i18n="viewProject">VER PROYECTO ↗</span></div>
+          <div class="project-meta"><div><p class="project-category" data-i18n="psychCategory">AFICHES / COMUNICACIÓN GRÁFICA</p><h3 data-i18n="psychTitle">Psicología de la <em>comunicación</em></h3></div><span class="project-arrow">↗</span></div>
+          <p class="project-desc" data-i18n="psychCard">Dos piezas académicas centradas en concepto, retórica visual y construcción de mensaje: un afiche publicitario para Crocs y una campaña de concientización sobre tabaquismo.</p>
+          <div class="project-tags"><span data-i18n="posterTag">AFICHE</span><span data-i18n="awarenessTag">CONCIENTIZACIÓN</span><span data-i18n="conceptTag">CONCEPTO</span></div>
+        </button>
+
+        <button class="project-card project-card--velum reveal reveal-delay" data-project="velum" data-category="branding graphic">
+          <span class="project-number">06 <i>—</i> <span data-i18n="conceptProject">PROYECTO CONCEPTUAL</span></span>
+          <div class="project-image project-image--velum"><img src="assets/images/velum-hero.png" alt="Identidad conceptual de VÉLUM Parfums, perfume negro con reflejos violetas" data-i18n-alt="velumImageAlt" loading="lazy" /><span class="image-glow"></span><span class="image-open" data-i18n="viewProject">VER PROYECTO ↗</span></div>
+          <div class="project-meta"><div><p class="project-category" data-i18n="velumCategory">IDENTIDAD DE MARCA / DISEÑO DE ENVASE</p><h3>VÉLUM <em>Parfums</em></h3></div><span class="project-arrow">↗</span></div>
+          <p class="project-desc" data-i18n="velumCard">Identidad visual conceptual para una perfumería de autor: misterio, elegancia y experiencia sensorial.</p>
+          <div class="project-tags"><span data-i18n="velumIdentityTag">IDENTIDAD</span><span data-i18n="packagingTag">DISEÑO DE ENVASE</span><span data-i18n="artDirectionTag">DIRECCIÓN DE ARTE</span></div>
+        </button>
+      </div>
+      <div class="projects-note reveal"><span class="note-symbol">✳</span><p data-i18n="projectsNote">Los proyectos académicos y conceptuales están identificados como tales. El resto reúne muestras seleccionadas de diseño y comunicación.</p></div>
+    </section>
+
+    <section class="about-section section-shell" id="sobre-mi">
+      <div class="section-heading reveal"><div><p class="section-index" data-i18n="aboutIndex">02 / SOBRE MÍ</p><h2 data-i18n="aboutTitle">Un poco de <em>universo.</em></h2></div><p class="section-intro" data-i18n="aboutIntro">Diseño desde la curiosidad: me interesa lo visual que despierta preguntas y lo que ayuda a comunicar mejor.</p></div>
+      <div class="about-layout">
+        <div class="about-visual reveal">
+          <div class="about-orb"></div>
+          <div class="about-monogram"><img src="assets/images/ja-mark.png" alt="Monograma JA" data-i18n-alt="monogramAlt" /></div>
+          <div class="about-sticker sticker-one"><span data-i18n="visualThinking">PENSAMIENTO<br />VISUAL ✳</span></div>
+          <div class="about-sticker sticker-two">BUENOS AIRES<br />ARGENTINA</div>
+          <div class="about-coordinate">34°36' S<br />58°22' W</div>
+        </div>
+        <div class="about-copy reveal reveal-delay">
+          <p class="about-lead" data-i18n="aboutLead">Soy Julieta, diseñadora gráfica y estudiante de Diseño Multimedial.</p>
+          <p data-i18n="aboutTextOne">Mi experiencia combina diseño gráfico, comunicación visual corporativa, contenidos digitales y producción audiovisual. En mi trabajo busco transformar ideas e información en piezas claras, atractivas y con intención.</p>
+          <p data-i18n="aboutTextTwo">Actualmente amplío mi formación en Escuela Da Vinci, con especial interés en edición audiovisual, animación gráfica y narrativa visual.</p>
+          <div class="about-facts"><div><span class="fact-label" data-i18n="aboutBase">01 / BASE</span><strong>Buenos Aires, AR</strong></div><div><span class="fact-label" data-i18n="aboutLanguages">02 / IDIOMAS</span><strong data-i18n="languageLevel">Español · Inglés B2</strong></div><div><span class="fact-label" data-i18n="aboutWorkMode">03 / MODALIDAD</span><strong data-i18n="workMode">Remoto · Híbrido</strong></div></div>
+          <a class="text-link" href="https://www.linkedin.com/in/julietabraham/" target="_blank" rel="noopener noreferrer">LINKEDIN <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience-section section-shell" id="experiencia">
+      <div class="section-heading reveal"><div><p class="section-index" data-i18n="experienceIndex">03 / EXPERIENCIA Y FORMACIÓN</p><h2 data-i18n="experienceTitle">Experiencia que <em>conecta.</em></h2></div><p class="section-intro" data-i18n="experienceIntro">Diseño, contenidos y comunicación en entornos corporativos y digitales.</p></div>
+      <div class="experience-grid">
+        <div class="timeline-panel reveal">
+          <div class="panel-topline"><span data-i18n="workLog">TRAYECTORIA.LOG</span><span data-i18n="presentDate">2019 — ACTUALIDAD</span></div>
+          <article class="timeline-item"><div class="timeline-marker"></div><div class="timeline-date" data-i18n="presentDate">2021 — ACTUALIDAD</div><div class="timeline-body"><h3>Securion</h3><p class="role" data-i18n="securionRole">Analista de Formación y Desarrollo</p><ul><li data-i18n="securionBullet1">Diseño y actualización de presentaciones, recursos gráficos y materiales visuales.</li><li data-i18n="securionBullet2">Producción y edición de videos de capacitación con locución, subtítulos y recursos visuales.</li><li data-i18n="securionBullet3">Desarrollo de materiales de comunicación interna y campañas institucionales.</li><li data-i18n="securionBullet4">Administración de contenidos LMS y elaboración de reportes e indicadores.</li></ul></div></article>
+          <article class="timeline-item"><div class="timeline-marker"></div><div class="timeline-date">2023 — 2025</div><div class="timeline-body"><h3 data-i18n="freelanceHeading">Trabajo independiente</h3><p class="role" data-i18n="freelanceRole">Diseñadora de Contenidos Digitales</p><ul><li data-i18n="freelanceBullet1">Edición y adaptación de contenidos audiovisuales para redes sociales.</li><li data-i18n="freelanceBullet2">Producción de reels para programas de formación online.</li></ul></div></article>
+          <article class="timeline-item"><div class="timeline-marker"></div><div class="timeline-date">2019 — 2020</div><div class="timeline-body"><h3>International House</h3><p class="role" data-i18n="ihRole">Diseñadora gráfica y gestora de redes</p><ul><li data-i18n="ihBullet1">Diseño de piezas gráficas y digitales para comunicación institucional.</li><li data-i18n="ihBullet2">Creación y publicación de contenidos para redes sociales.</li></ul></div></article>
+        </div>
+        <div class="education-column">
+          <div class="info-panel reveal reveal-delay"><div class="panel-topline"><span data-i18n="educationDat">FORMACIÓN.DAT</span><span>01</span></div><div class="education-item"><span class="education-year" data-i18n="inProgress">EN CURSO</span><h3>Escuela Da Vinci</h3><p data-i18n="davinci">Tecnicatura Superior en Diseño Multimedial</p><span class="education-status" data-i18n="inProgress">EN CURSO</span></div><div class="education-item"><span class="education-year">2018 — 2021</span><h3>UCES</h3><p data-i18n="uces">Licenciatura en Diseño Gráfico y Comunicación Visual · 19 materias aprobadas.</p></div><div class="education-item"><span class="education-year" data-i18n="inProgress">EN CURSO</span><h3>Coderhouse</h3><p data-i18n="figma">Prototipado con Figma · formación en curso</p></div></div>
+          </div></div></section>
+
+    <section class="tools-section section-shell" id="herramientas">
+      <div class="section-heading reveal"><div><p class="section-index" data-i18n="toolsIndex">04 / HERRAMIENTAS</p><h2 data-i18n="toolsTitle">Herramientas de <em>trabajo.</em></h2></div><p class="section-intro" data-i18n="toolsIntro">Un conjunto de herramientas para diseño, producción audiovisual y creación de contenidos digitales.</p></div>
+      <div class="tools-grid">
+        <div class="tool-card reveal"><div class="tool-icon">✳</div><p class="tool-index" data-i18n="toolVisualIndex">01 / DISEÑO</p><h3 data-i18n="toolDesign">Diseño gráfico</h3><div class="tool-tags"><span>Illustrator</span><span>Photoshop</span><span>InDesign</span><span>Lightroom</span><span>Canva</span></div></div>
+        <div class="tool-card reveal reveal-delay"><div class="tool-icon">◉</div><p class="tool-index" data-i18n="toolMotionIndex">02 / AUDIOVISUAL</p><h3 data-i18n="toolMotion">Edición y animación</h3><div class="tool-tags"><span>Premiere Pro</span><span>After Effects</span><span>CapCut</span></div></div>
+        <div class="tool-card reveal"><div class="tool-icon">⌘</div><p class="tool-index" data-i18n="toolContentIndex">03 / CONTENIDOS</p><h3 data-i18n="toolLearning">Contenidos digitales</h3><div class="tool-tags"><span>Storyline</span><span>PowerPoint</span><span>Gamma</span><span>ElevenLabs</span></div></div>
+        <div class="tool-card reveal reveal-delay"><div class="tool-icon">⌁</div><p class="tool-index" data-i18n="toolDigitalIndex">04 / TECNOLOGÍA</p><h3 data-i18n="toolDigital">Herramientas digitales</h3><div class="tool-tags"><span data-i18n="figmaTag">Figma · en curso</span><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>ChatGPT</span><span>Claude</span><span>Firefly</span><span>Excel</span></div></div>
+      </div>
+      <p class="tools-footnote mono" data-i18n="toolsNote">Las herramientas se presentan como parte de mi experiencia y formación; no se indican niveles de dominio no verificados.</p>
+    </section>
+
+    <section class="contact-section section-shell" id="contacto">
+      <div class="contact-window reveal">
+        <div class="window-titlebar"><div class="window-title"><span class="window-icon">✳</span> <span data-i18n="contactWindowPath">C:\sistema\contacto.exe</span></div><div class="window-controls"><i>−</i><i>□</i><i>×</i></div></div>
+        <div class="contact-content">
+          <p class="section-index" data-i18n="contactIndex">05 / CONTACTO</p>
+                    <h2 data-i18n="contactTitle">¿Tenés una idea?<br /><em>Démosle forma.</em></h2>
+          <div class="contact-bottom"><div class="contact-links"><a href="mailto:abrahamjulieta@outlook.com">abrahamjulieta@outlook.com <span>↗</span></a><a href="https://www.linkedin.com/in/julietabraham/" target="_blank" rel="noopener noreferrer">LINKEDIN <span>↗</span></a><a href="docs/CV_Julieta_Abraham.pdf" data-cv-link target="_blank" rel="noopener noreferrer" data-i18n="downloadCV">Descargar CV <span>↓</span></a></div><div class="contact-status"><i class="status-dot"></i><span data-i18n="available">ABIERTA A NUEVAS OPORTUNIDADES</span><small data-i18n="contactLocation">BUENOS AIRES · JORNADA COMPLETA · REMOTO / HÍBRIDO</small></div></div>
+        </div>
+        <div class="contact-window-footer"><span data-i18n="sessionActive">SESIÓN ACTIVA_</span><span>JULIETA ABRAHAM ©</span><a href="#inicio" data-i18n="backToTop">VOLVER ARRIBA ↑</a></div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="project-dialog" id="projectDialog" aria-labelledby="dialogTitle">
+    <div class="dialog-shell">
+      <div class="dialog-top"><span class="mono" id="dialogEyebrow" data-i18n="projectFile">ARCHIVO DEL PROYECTO</span><button class="dialog-close" type="button" aria-label="Cerrar proyecto" data-i18n-aria="closeProject">×</button></div>
+      <div class="dialog-body" id="dialogBody"></div>
+      <div class="dialog-bottom"><span>JULIETA ABRAHAM / PORTFOLIO</span><span class="mono" data-i18n="escToClose">ESC PARA CERRAR</span></div>
+    </div>
+  </dialog>
+
+  <dialog class="image-lightbox" id="imageLightbox" aria-label="Vista ampliada de la pieza">
+    <button class="image-lightbox-close" type="button" aria-label="Cerrar imagen">×</button>
+    <figure>
+      <img id="imageLightboxImage" src="" alt="" />
+      <figcaption id="imageLightboxCaption"></figcaption>
+    </figure>
+    <p class="image-lightbox-hint mono">ESC · CERRAR</p>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
